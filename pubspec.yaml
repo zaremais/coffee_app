@@ -1,0 +1,58 @@
+name: coffee_app
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.1
+
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  flutter_gen: ^5.10.0
+  flutter_svg: ^2.2.2
+  google_fonts: ^6.2.1
+  salomon_bottom_bar: ^3.3.2
+  carousel_slider: ^5.0.0
+  animate_do: ^4.2.0
+  cupertino_icons: ^1.0.8
+  
+  json_annotation: ^4.9.0
+  build_runner: ^2.10.4
+  riverpod: ^2.6.1
+  provider: ^6.1.5+1
+  flutter_riverpod: ^2.6.1
+
+dev_dependencies:
+  flutter_gen_runner:
+  json_serializable: ^6.11.3
+  flutter_test:
+    sdk: flutter
+
+
+  flutter_lints: ^6.0.0
+
+flutter_gen:
+  output: lib/core/utils/gen/
+  line_length: 80  
+
+
+
+flutter:
+
+ 
+  uses-material-design: true
+
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/demos/
+    - assets/images/coffee_app/
+
+
